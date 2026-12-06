@@ -22,7 +22,8 @@ Related notes elsewhere (read them, don't repeat them here):
   ("The plan: no hand swaps"). Clip mirroring is proven offline (`scripts/anim/mirror.py`, renders in `tmp/anim/`).
   **Nothing has been tried in game yet.** Next step: the in-game prototype listed at the end of the plan.
 - **Design:** under discussion with the user (see "Open questions").
-- **Decompile:** temporary, in a session scratchpad. Re-create it with the Vineflower recipe in ZomboidFixesB42/CLAUDE.md
+- **Decompile:** read the ready one in the modding hub `D:\Zomboid\<version>\src` (its README.md; `decompile.sh`
+  makes one for a new build). Older recipe, kept for reference: the Vineflower recipe in ZomboidFixesB42/CLAUDE.md
   (on Windows: the game's `jre64/bin/java.exe`; extract the jar's `zombie/` with Python `zipfile`, Git Bash `unzip`
   stopped after 135 classes). Line numbers below were taken from 42.20; the ones re-checked in 42.21 (`Weapon.java`,
   `SwipeStatePlayer` 128-134 / 199 / 209, `CombatManager` 518 / 670, `IsoGameCharacter` 16668) have not moved.
