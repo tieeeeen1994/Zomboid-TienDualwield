@@ -12,5 +12,7 @@ description=
 description=Keys are set in the game's Key Bindings, under Dual Wield. Each feature can be switched off in the sandbox options.
 description=
 description=Build 42 only. In multiplayer the server needs it in its mod list like any other mod.
+description=
+description=[url=https://ko-fi.com/tieeeeen1994][img]https://i.imgur.com/30OK0zE.png[/img][/url]
 tags=Build 42;Weapons;Multiplayer
 visibility=private
